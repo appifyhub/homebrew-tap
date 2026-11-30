@@ -5,13 +5,13 @@
 class Abot < Formula
   desc "Command-line interface for The Agent"
   homepage "https://agent.appifyhub.com"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v1.1.0/abot_1.1.0_darwin_amd64.tar.gz"
-      sha256 "1564313d2e00df53cc1aa7fd6961b9677775cc3870a851013fc27f670a841a51"
+      url "https://github.com/appifyhub/agent-cli/releases/download/v1.2.0/abot_1.2.0_darwin_amd64.tar.gz"
+      sha256 "4afe70b2afaa2bf6dabb9b0eb641c85da503748704dc24da59d17968b5524edd"
 
       define_method(:install) do
         bin.install "abot"
@@ -19,8 +19,8 @@ class Abot < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v1.1.0/abot_1.1.0_darwin_arm64.tar.gz"
-      sha256 "f8e12c2c9388f59e410ab729733d6a6d168907f2f70088a9799ce424595cc4b8"
+      url "https://github.com/appifyhub/agent-cli/releases/download/v1.2.0/abot_1.2.0_darwin_arm64.tar.gz"
+      sha256 "22c4e1477efb9666e7101d8d99be313cf53d3d2cd6d365603133d8613752dbd8"
 
       define_method(:install) do
         bin.install "abot"
@@ -31,16 +31,16 @@ class Abot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v1.1.0/abot_1.1.0_linux_amd64.tar.gz"
-      sha256 "451f0b50f1c64ea5d89c02c7145a351566b04c703f1d3614c61efe9e8d30bfb9"
+      url "https://github.com/appifyhub/agent-cli/releases/download/v1.2.0/abot_1.2.0_linux_amd64.tar.gz"
+      sha256 "d1c1ad52646f2d360c3afaf15e33f3003a8d2b002288c68a2926deb296b16912"
       define_method(:install) do
         bin.install "abot"
         bin.install_symlink "abot" => "@abot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v1.1.0/abot_1.1.0_linux_arm64.tar.gz"
-      sha256 "3c8b6c376223c003c96fbb1e86efa04d7382e6c9e43fd9c75a40df2c9c59ebfc"
+      url "https://github.com/appifyhub/agent-cli/releases/download/v1.2.0/abot_1.2.0_linux_arm64.tar.gz"
+      sha256 "ebdfacafa5e70052b76730ade9851696957f8a85c9f842a557aebe858a8f31d5"
       define_method(:install) do
         bin.install "abot"
         bin.install_symlink "abot" => "@abot"
