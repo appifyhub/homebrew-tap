@@ -5,13 +5,13 @@
 class Abot < Formula
   desc "Command-line interface for Abot"
   homepage "https://abot.appifyhub.com"
-  version "2.1.0"
+  version "2.1.2"
   license "OANAT-1.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_darwin_amd64.tar.gz"
-      sha256 "403ea6605ec1212384f6776b254512d737410b477b005e28d94a921fb06b83ad"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.2/abot_2.1.2_darwin_amd64.tar.gz"
+      sha256 "3b712c7c0324298736d8425ba08cd788a5261b0e04727f1325912050fd33b2fa"
 
       define_method(:install) do
         bin.install "abot"
@@ -19,8 +19,8 @@ class Abot < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_darwin_arm64.tar.gz"
-      sha256 "bdbfd14e8efcb23ee26097781df1b910bf9ddac57d56a05d44aab4adf1f720a5"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.2/abot_2.1.2_darwin_arm64.tar.gz"
+      sha256 "e2b09d97d0ac1cd9688424dcbde4e5659415886c92f3a566e193c029e646f9d3"
 
       define_method(:install) do
         bin.install "abot"
@@ -31,8 +31,8 @@ class Abot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_linux_amd64.tar.gz"
-      sha256 "321a43180eccb9a9445d6ac7b4c2431cc41c9835f460d55dc188af1f9894e7b5"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.2/abot_2.1.2_linux_amd64.tar.gz"
+      sha256 "f74e5b090ae4f72943e32692db07fb8723186c5d10c19bcad6a809fdbb3114a2"
 
       define_method(:install) do
         bin.install "abot"
@@ -40,8 +40,8 @@ class Abot < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_linux_arm64.tar.gz"
-      sha256 "9c3b484bfae2b5c6462020801e8d0eed7657306f5be81c5932a99564aefdd802"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.2/abot_2.1.2_linux_arm64.tar.gz"
+      sha256 "f171ea578a0fc5ceaf0106b7ec38dbc114497266d23584e0da6dc86a6457dabb"
 
       define_method(:install) do
         bin.install "abot"
