@@ -6,7 +6,7 @@ class Abot < Formula
   desc "Command-line interface for Abot"
   homepage "https://abot.appifyhub.com"
   version "2.1.0"
-  license "MIT"
+  license "OANAT-1.0"
 
   on_macos do
     if Hardware::CPU.intel?
