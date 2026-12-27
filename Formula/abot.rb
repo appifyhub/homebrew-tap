@@ -10,7 +10,7 @@ class Abot < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v2.1.0/abot_2.1.0_darwin_amd64.tar.gz"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_darwin_amd64.tar.gz"
       sha256 "403ea6605ec1212384f6776b254512d737410b477b005e28d94a921fb06b83ad"
 
       define_method(:install) do
@@ -19,7 +19,7 @@ class Abot < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v2.1.0/abot_2.1.0_darwin_arm64.tar.gz"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_darwin_arm64.tar.gz"
       sha256 "bdbfd14e8efcb23ee26097781df1b910bf9ddac57d56a05d44aab4adf1f720a5"
 
       define_method(:install) do
@@ -31,7 +31,7 @@ class Abot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v2.1.0/abot_2.1.0_linux_amd64.tar.gz"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_linux_amd64.tar.gz"
       sha256 "321a43180eccb9a9445d6ac7b4c2431cc41c9835f460d55dc188af1f9894e7b5"
 
       define_method(:install) do
@@ -40,7 +40,7 @@ class Abot < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/appifyhub/agent-cli/releases/download/v2.1.0/abot_2.1.0_linux_arm64.tar.gz"
+      url "https://github.com/appifyhub/abot-cli/releases/download/v2.1.0/abot_2.1.0_linux_arm64.tar.gz"
       sha256 "9c3b484bfae2b5c6462020801e8d0eed7657306f5be81c5932a99564aefdd802"
 
       define_method(:install) do
