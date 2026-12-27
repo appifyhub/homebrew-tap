@@ -18,4 +18,4 @@ To add a project, submit a pull request with its formula in `Formula/<project>.r
 
 ## License
 
-[MIT](LICENSE).
+[Apache-2.0](LICENSE).
